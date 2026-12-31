@@ -60,6 +60,7 @@ Every push is linted, tested and built, then published as a Docker image tagged 
 
 ## University projects
 
+- **Wall-following car** (Arduino, C/C++, team project): a small car that drives itself between walls, using infrared and ultrasonic sensors. I built the hardware and wrote the driving code, including the PD controller that keeps it centred.
 - **CPU scheduler and memory manager** (C, team of four): simulates how an operating system shares the processor between programs, with four scheduling algorithms and buddy memory allocation. I wrote the round robin scheduler, the process launching and the performance statistics, and part of the memory allocator.
 - **Restaurant ordering app** (C#, SQL Server, team of four): a desktop app for customers, restaurants, drivers and admins. I built the order tracking, the driver screens and the customer reviews.
 - **Collaborative text editor** (Java, WebSockets, team of four): several people edit the same document at once and see each other's cursors, with edits merged without conflicts.
@@ -73,7 +74,7 @@ Every push is linted, tested and built, then published as a Docker image tagged 
 
 ## Tools I've worked with
 
-- **Languages:** C#, Python, JavaScript, Dart, SQL
+- **Languages:** C#, Python, C/C++, JavaScript, Dart, SQL
 - **Backend and data:** ASP.NET Core, FastAPI, SQL Server, MySQL, Redis, RabbitMQ, PySpark
 - **AI:** PyTorch, OpenCV, EasyOCR
 - **Cloud and automation:** Docker, Kubernetes, Azure, GitHub Actions, Azure Pipelines, Jenkins, Nginx, Linux
