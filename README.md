@@ -55,7 +55,15 @@ Every push is linted, tested and built, then published as a Docker image tagged 
 - **[Formula 1 predictions](https://github.com/Adamelmasry52/CMPS451-Big-Data---Sp26)** (team): I built the prediction notebook in PySpark, from cleaning the race data to models that predict finishing position and who reaches the podium.
 - **Arabic student ID scanner** (team): reads names and numbers from photos of ID cards. I worked on cleaning up the images and reading the Arabic text, and compared a vision-language model with our OCR pipeline.
 - **[Franco-Arabic to Arabic](https://www.kaggle.com/code/ahmedwaelmoh/11d-holdout-bilstm)** (team): turns Arabic typed in English letters into Arabic script. I ran the final evaluation of one of our models on 27,147 unseen texts.
+- **Machine fault detection from sound** (team of four): a PyTorch neural network that listens to a recording and tells which of three machines it is and whether it's running normally.
 - **Stock market chatbot** (CI Capital internship): a FastAPI prototype that answers questions about companies on the Egyptian Exchange, using only the figures it is given.
+
+## University projects
+
+- **CPU scheduler and memory manager** (C, team of four): simulates how an operating system shares the processor between programs, with four scheduling algorithms and buddy memory allocation. I wrote the round robin scheduler, the process launching and the performance statistics, and part of the memory allocator.
+- **Restaurant ordering app** (C#, SQL Server, team of four): a desktop app for customers, restaurants, drivers and admins. I built the order tracking, the driver screens and the customer reviews.
+- **Collaborative text editor** (Java, WebSockets, team of four): several people edit the same document at once and see each other's cursors, with edits merged without conflicts.
+- **Flowchart builder** (C++, team of four): a drawing tool for building flowcharts. I worked on saving, loading and switching to simulation mode.
 
 ## Experience
 
