@@ -1,26 +1,72 @@
 ## Hi, I'm Ahmed
 
-I'm a final-year Computer and Communication Engineering student at Cairo University, graduating in June 2027. I like the work between writing code and running it: CI/CD pipelines, containers, Linux and backend services.
+I'm a final-year Computer and Communication Engineering student at Cairo University, graduating in June 2027. I like building software end to end: the backend, the app people use, and the setup that gets it running. My projects so far cover backend services, cloud and automation, mobile AR, and machine learning.
 
-**I'm looking for a DevOps, cloud or software internship**, in Cairo or remote. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/ahmed-wael-mohamed).
+**I'm looking for a software or technology internship**, in Cairo or remote. The best way to reach me is by email: **[ahmedwaelmoh1@gmail.com](mailto:ahmedwaelmoh1@gmail.com)**. I'm also on [LinkedIn](https://www.linkedin.com/in/ahmed-wael-mohamed).
 
-### Selected work
+## Main projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [CI pipeline for a React app](https://github.com/AH-WAEL/cicd-react-app) | Lints, tests and builds every push, then publishes a Docker image tagged with its commit | GitHub Actions, Docker, GHCR |
-| [Order platform](https://github.com/AH-WAEL/OrderDesktopApp) | Login, product and live order services with a Windows desktop client | ASP.NET Core 8, Redis, RabbitMQ, SignalR, Azure Pipelines |
-| [SupportTool](https://github.com/AH-WAEL/SupportTool) (team) | Support alerts that run scheduled SQL checks and stream the results to users live | ASP.NET Core 8, SignalR, SQL Server |
-| [GoKemet AR prototype](https://github.com/AH-WAEL/AR_test) | AR image tracking and surface placement on Android and iPhone, with an automated iOS build | Flutter, ARCore, ARKit, GitHub Actions |
-| [LinkedIn clone](https://github.com/team-8-SW) (team) | I handled DevOps: containers, automated builds and deployment on Azure VMs | Docker Compose, Jenkins, Nginx, Azure |
+### [SupportTool](https://github.com/AH-WAEL/SupportTool) (team)
+A live alert system for support teams. Each alert is a card that runs its own SQL check on a schedule, and the results appear on users' screens as they come in.
+- Each card has its own database, interval and threshold, and can be added, changed or removed while the system is running.
+- Checks run only when someone assigned to the card is online, and a slow check never overlaps with its next run.
+- Four backend services plus a Windows desktop client, run with Docker Compose.
+- **My part:** most of the login service (JWT with refresh tokens), plus work on the scheduler, card endpoints, live updates and soft delete.
 
-### Experience
+`ASP.NET Core 8` `SignalR` `SQL Server` `Docker` `WinForms`
 
-- **EFG Holding**, DevOps intern, 2026, and backend intern, 2025
-- **CI Capital**, AI / IT intern, 2026
-- **Beltone Financial**, DevOps / infrastructure intern, 2025
+### [Order platform](https://github.com/AH-WAEL/OrderDesktopApp)
+Separate login, product and live order services behind one Windows desktop app.
+- New orders arrive through a RabbitMQ queue and are pushed to every open client over SignalR, with no refreshing.
+- Users and admins have different permissions, and the desktop app renews expired logins by itself.
+- Azure Pipelines builds and deploys the API to a self-hosted machine.
 
-### Tools I use
+`ASP.NET Core 8` `EF Core` `RabbitMQ` `Redis` `SignalR` `Azure Pipelines`
 
-- **DevOps and cloud:** Docker, Kubernetes, GitHub Actions, Azure Pipelines, Jenkins, Linux, Nginx, Azure
-- **Backend:** C# / ASP.NET Core, Python / FastAPI, SQL Server, MySQL, Redis, RabbitMQ
+### [GoKemet AR prototype](https://github.com/AH-WAEL/AR_test) (graduation project, in progress)
+An early prototype for an AR tourism app for Egypt, which I'm working on in a team of four. Point the phone at a printed image or a flat surface and a 3D model appears there and stays in place.
+- Runs on both Android and iPhone from one codebase, and follows the image when it moves.
+- GitHub Actions builds the iPhone app in the cloud, so no Mac is needed.
+
+`Flutter` `ARCore` `ARKit` `GitHub Actions`
+
+### [LinkedIn clone](https://github.com/team-8-SW) (team)
+A full social network built as a software engineering course project, with separate frontend and backend teams.
+- **My part:** getting it online and keeping it deployable. I packaged the app in containers, automated the builds, and set it up on separate Azure virtual machines behind HTTPS, with the databases closed to the internet.
+- I also worked on login and permissions in the backend.
+
+`Azure` `Docker Compose` `Jenkins` `GitHub Actions` `Nginx` `Node.js`
+
+### [Life in Weeks](https://github.com/AH-WAEL/life-weeks) ([try it](https://ah-wael.github.io/life-weeks/))
+A goal and habit tracker that shows your life as a grid of weeks.
+- Works offline, keeps your data on your own device, and can sync through your own Google Sheet.
+- Has reminders, backup and restore, light and dark themes, and an iPhone home screen widget.
+
+`JavaScript` `HTML/CSS`, no frameworks
+
+### [CI pipeline for a React app](https://github.com/AH-WAEL/cicd-react-app)
+Every push is linted, tested and built, then published as a Docker image tagged with the exact commit it came from. The pipeline is mine; the app came from the instructor.
+
+`GitHub Actions` `Docker` `GHCR`
+
+## AI and data projects
+
+- **[Reinforcement learning agents](https://github.com/AH-WAEL/assignment-4-Reinforcement-4-)** (team of two): A2C, PPO, SAC and DDQN written in PyTorch and compared across three environments and 81 tuning runs, with a report on what worked and what didn't.
+- **[Formula 1 predictions](https://github.com/Adamelmasry52/CMPS451-Big-Data---Sp26)** (team): I built the prediction notebook in PySpark, from cleaning the race data to models that predict finishing position and who reaches the podium.
+- **Arabic student ID scanner** (team): reads names and numbers from photos of ID cards. I worked on cleaning up the images and reading the Arabic text, and compared a vision-language model with our OCR pipeline.
+- **[Franco-Arabic to Arabic](https://www.kaggle.com/code/ahmedwaelmoh/11d-holdout-bilstm)** (team): turns Arabic typed in English letters into Arabic script. I ran the final evaluation of one of our models on 27,147 unseen texts.
+- **Stock market chatbot** (CI Capital internship): a FastAPI prototype that answers questions about companies on the Egyptian Exchange, using only the figures it is given.
+
+## Experience
+
+- **EFG Holding**, DevOps intern (2026) and backend intern (2025)
+- **CI Capital**, AI / IT intern (2026)
+- **Beltone Financial**, DevOps / infrastructure intern (2025)
+
+## Tools I've worked with
+
+- **Languages:** C#, Python, JavaScript, Dart, SQL
+- **Backend and data:** ASP.NET Core, FastAPI, SQL Server, MySQL, Redis, RabbitMQ, PySpark
+- **AI:** PyTorch, OpenCV, EasyOCR
+- **Cloud and automation:** Docker, Kubernetes, Azure, GitHub Actions, Azure Pipelines, Jenkins, Nginx, Linux
+- **Apps:** Flutter, WinForms
