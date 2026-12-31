@@ -2,7 +2,7 @@
 
 I'm a final-year Computer and Communication Engineering student at Cairo University, graduating in June 2027. I like building software end to end: the backend, the app people use, and the setup that gets it running. My projects so far cover backend services, cloud and automation, mobile AR, and machine learning.
 
-**I'm looking for a software or technology internship**, in Cairo or remote. The best way to reach me is by email: **[ahmedwaelmoh1@gmail.com](mailto:ahmedwaelmoh1@gmail.com)**. I'm also on [LinkedIn](https://www.linkedin.com/in/ahmed-wael-mohamed).
+**I'm looking for a software or technology internship**, in Cairo or remote. The best way to reach me is by email: **[ahmedwaelmoh1@gmail.com](mailto:ahmedwaelmoh1@gmail.com)**. I'm also on [LinkedIn](https://www.linkedin.com/in/ahmed-wael-mohamed) and [Kaggle](https://www.kaggle.com/ahmedwaelmoh).
 
 ## Main projects
 
